@@ -1,0 +1,19 @@
+{
+  "judge_models": {
+    "deepseek": {
+      "name": "deepseek",
+      "api_key": "${DEEPSEEK_JUDGE_API_KEY}",
+      "base_url": "https://api.deepseek.com/v1",
+      "model_id": "deepseek-chat",
+      "description": "DeepSeek Chat 评测模型"
+    },
+    "qwen-max": {
+      "name": "qwen-max",
+      "api_key": "${DASHSCOPE_API_KEY}",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "model_id": "qwen-max",
+      "description": "Qwen-Max 评测模型"
+    }
+  },
+  "default_judge": "deepseek"
+}

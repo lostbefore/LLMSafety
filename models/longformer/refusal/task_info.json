@@ -1,0 +1,8 @@
+{
+  "task": "refusal",
+  "task_name": "拒答评测",
+  "best_epoch": 1,
+  "best_f1": 0.9739497454191268,
+  "model_name": "/root/train/allenai-longformer-base-4096",
+  "max_length": 2048
+}

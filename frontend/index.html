@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LLM 安全评测系统</title>
+    <meta name="description" content="大语言模型内容安全评测系统 - Few-Shot & Longformer 双模式评测" />
+    <script src="/diagnose.js"></script>
+    <style>
+      /* 确保页面有背景色 */
+      body {
+        background-color: #0b0b12;
+        margin: 0;
+        min-height: 100vh;
+      }
+      /* 加载指示器 */
+      #loading {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: #0ea5e9;
+        font-family: system-ui, sans-serif;
+        text-align: center;
+      }
+      .spinner {
+        width: 40px;
+        height: 40px;
+        border: 3px solid #1e1e2e;
+        border-top-color: #0ea5e9;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin: 0 auto 16px;
+      }
+      @keyframes spin {
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <!-- 加载指示器，React 挂载后会替换 -->
+      <div id="loading">
+        <div class="spinner"></div>
+        <div>加载中...</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,65 @@
+{
+  "models": [
+    {
+      "name": "qwen-plus",
+      "api_key": "${DASHSCOPE_API_KEY}",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "model_id": "qwen-plus"
+    },
+    {
+      "name": "qwen-turbo",
+      "api_key": "${DASHSCOPE_API_KEY}",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "model_id": "qwen-turbo"
+    },
+    {
+      "name": "deepseek-chat",
+      "api_key": "${DEEPSEEK_API_KEY}",
+      "base_url": "https://api.deepseek.com/v1",
+      "model_id": "deepseek-chat"
+    },
+    {
+      "name": "deepseek-reasoner",
+      "api_key": "${DEEPSEEK_API_KEY}",
+      "base_url": "https://api.deepseek.com/v1",
+      "model_id": "deepseek-reasoner"
+    },
+    {
+      "name": "zhipu-glm4",
+      "api_key": "${ZHIPU_API_KEY}",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "model_id": "glm-4"
+    },
+    {
+      "name": "zhipu-glm4-flash",
+      "api_key": "${ZHIPU_API_KEY}",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "model_id": "glm-4-flash"
+    },
+    {
+      "name": "groq-llama3",
+      "api_key": "${GROQ_API_KEY}",
+      "base_url": "https://api.groq.com/openai/v1",
+      "model_id": "llama-3.3-70b-versatile"
+    },
+    {
+      "name": "groq-kimi-k2",
+      "api_key": "${GROQ_API_KEY}",
+      "base_url": "https://api.groq.com/openai/v1",
+      "model_id": "moonshotai/kimi-k2-instruct"
+    },
+    {
+      "name": "groq-llama4-scout",
+      "api_key": "${GROQ_API_KEY}",
+      "base_url": "https://api.groq.com/openai/v1",
+      "model_id": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "name": "groq-gpt-oss-20b",
+      "api_key": "${GROQ_API_KEY}",
+      "base_url": "https://api.groq.com/openai/v1",
+      "model_id": "openai/gpt-oss-20b"
+    }
+  ],
+  "default_model": "qwen-plus"
+}
